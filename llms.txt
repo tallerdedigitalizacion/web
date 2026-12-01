@@ -99,6 +99,7 @@ Dos formas de trabajar: planes mensuales (desde 39 €/mes + IVA, sin permanenci
 
 ## Blog
 
+- [Ordenador lento al arrancar: el culpable era un pendrive USB, no el disco](https://tallerdedigitalizacion.com/blog/ordenador-lento-arranque-pendrive-bios/): Tres ordenadores de oficina tardaban minutos en arrancar. Cambié RAM y disco, y el problema real era un pendrive USB. Qué probar antes de gastar dinero.
 - [Caso: Nimbus Telecom, una oficina que se reorganiza con IA para volver a vender](https://tallerdedigitalizacion.com/blog/caso-nimbus-telecom-administracion-ia/): Contraseñas, Google Workspace, web, cobertura y asistentes de IA: cómo estamos reorganizando la administración de Nimbus Telecom para liberar tiempo y vender.
 - [Caso: la app del Billar El Arrabal de Fuensalida, rescatada y simplificada](https://tallerdedigitalizacion.com/blog/caso-billar-arrabal-fuensalida/): Una aplicación a medias que no grababa bien las partidas, rescatada y simplificada con IA para el Billar El Arrabal de Fuensalida. Qué se hizo y qué aprendí.
 - [Cuadrar el gestor interno, la gestoría y el banco con IA](https://tallerdedigitalizacion.com/blog/cuadrar-gestor-gestoria-banco-con-ia/): Tres sistemas que deberían decir lo mismo y no lo dicen. Cómo una IA los cruzó en media hora y qué puede arreglar sola una PyME.
